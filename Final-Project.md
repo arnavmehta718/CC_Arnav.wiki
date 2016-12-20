@@ -5,4 +5,4 @@ Directions:
 2. record a small gif of you, dancing, moving, dabbing to that song. 
 3. repeat as many times as you would like. 
 
-![](https://drive.google.com/file/d/0Bzi1MG4fXiU9YXVKYk1uZGxkam8/view)
+![](file:///C:/Users/arnav/Pictures/screenshot3.PNG)
