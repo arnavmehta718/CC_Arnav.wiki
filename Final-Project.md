@@ -4,9 +4,4 @@ Directions:
 1. choose a song you like
 2. record a small gif of you, dancing, moving, dabbing to that song. 
 3. repeat as many times as you would like. 
-
-![](file:///C:/Users/arnav/Pictures/screenshot3.PNG)
-
-![](file:///C:/Users/arnav/Pictures/screenshot2.PNG)
-
-![](file:///C:/Users/arnav/Pictures/screenshot1.PNG)
+![](https://drive.google.com/drive/folders/0Bzi1MG4fXiU9MEJhZDdHSDZ5U1U)
