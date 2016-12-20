@@ -6,3 +6,7 @@ Directions:
 3. repeat as many times as you would like. 
 
 [Code](https://github.com/arnavmehta718/CC_Arnav/blob/master/FinalProject_ArnavMehta_OFFICIAL_/FinalProject_ArnavMehta_OFFICIAL_.pde)
+
+![](https://s27.postimg.org/9azussmsz/screenshot1.png)
+![](https://s24.postimg.org/jxxals4tx/screenshot2.png)
+![](https://s24.postimg.org/nz72sulf9/screenshot3.png)
